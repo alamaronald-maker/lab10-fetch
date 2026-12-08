@@ -114,5 +114,7 @@ Se verificó cómo controlar una respuesta de error y cómo mostrar un mensaje c
 
 ## Repositorio en GitHub
 
-El enlace al repositorio se agregará después de publicar el proyecto en GitHub.
+El proyecto se encuentra publicado en GitHub:
+
+**[Ver repositorio: Laboratorio 10 - lab10-fetch](https://github.com/alamaronald-maker/lab10-fetch)**
 
